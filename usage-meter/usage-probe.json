@@ -1,0 +1,815 @@
+{
+ "desktop": {
+  "url": "http://localhost:3000/app",
+  "m0": {
+   "vw": 1440,
+   "vh": 900,
+   "aside": {
+    "x": 960,
+    "y": 0,
+    "w": 480,
+    "h": 900,
+    "top": 0,
+    "bottom": 900,
+    "left": 960,
+    "right": 1440
+   },
+   "scroller": {
+    "x": 961,
+    "y": 53,
+    "w": 479,
+    "h": 847,
+    "top": 53,
+    "bottom": 900,
+    "left": 961,
+    "right": 1440
+   },
+   "scrollerScrollTop": 0,
+   "scrollerScrollHeight": 847,
+   "scrollerClientHeight": 847,
+   "sticky": {
+    "x": 961,
+    "y": 69,
+    "w": 479,
+    "h": 328,
+    "top": 69,
+    "bottom": 397,
+    "left": 961,
+    "right": 1440
+   },
+   "stickyStyle": {
+    "position": "sticky",
+    "top": "0px",
+    "marginTop": "-16px",
+    "marginBottom": "4px",
+    "paddingTop": "16px",
+    "zIndex": "10",
+    "overflowY": "auto",
+    "maxHeight": "495px",
+    "display": "block"
+   },
+   "ask": {
+    "x": 977,
+    "y": 85,
+    "w": 447,
+    "h": 292,
+    "top": 85,
+    "bottom": 377,
+    "left": 977,
+    "right": 1424
+   },
+   "usage": {
+    "x": 977,
+    "y": 385,
+    "w": 447,
+    "h": 28,
+    "top": 385,
+    "bottom": 413,
+    "left": 977,
+    "right": 1424
+   },
+   "usageStyle": {
+    "position": "static",
+    "top": "auto",
+    "marginTop": "0px",
+    "marginBottom": "16px",
+    "paddingTop": "0px",
+    "zIndex": "auto",
+    "overflowY": "visible",
+    "maxHeight": "none",
+    "display": "block"
+   },
+   "overlapPx": 12,
+   "usageText": "$0.00 of $49.00 used this month 0%",
+   "spans": [
+    {
+     "text": "$0.00 of $49.00 used this month",
+     "rect": {
+      "x": 977,
+      "y": 385,
+      "w": 170.9,
+      "h": 18,
+      "top": 385,
+      "bottom": 403,
+      "left": 977,
+      "right": 1147.9
+     },
+     "coveredTop": 12,
+     "coveredByStickyAtMid": true,
+     "hitTag": "DIV"
+    },
+    {
+     "text": "$0.00",
+     "rect": {
+      "x": 977,
+      "y": 386,
+      "w": 29.5,
+      "h": 16,
+      "top": 386,
+      "bottom": 402,
+      "left": 977,
+      "right": 1006.5
+     },
+     "coveredTop": 11,
+     "coveredByStickyAtMid": true,
+     "hitTag": "DIV"
+    },
+    {
+     "text": "of $49.00 used this month",
+     "rect": {
+      "x": 1006.5,
+      "y": 386,
+      "w": 141.3,
+      "h": 16,
+      "top": 386,
+      "bottom": 402,
+      "left": 1006.5,
+      "right": 1147.9
+     },
+     "coveredTop": 11,
+     "coveredByStickyAtMid": true,
+     "hitTag": "DIV"
+    },
+    {
+     "text": "0%",
+     "rect": {
+      "x": 1407.7,
+      "y": 385,
+      "w": 16.3,
+      "h": 18,
+      "top": 385,
+      "bottom": 403,
+      "left": 1407.7,
+      "right": 1424
+     },
+     "coveredTop": 12,
+     "coveredByStickyAtMid": true,
+     "hitTag": "DIV"
+    }
+   ],
+   "hitAtUsageMid": {
+    "atX": 1007,
+    "atY": 399,
+    "tag": "SPAN",
+    "cls": "opacity-75",
+    "text": "of $49.00 used this month",
+    "inUsage": true,
+    "inSticky": false
+   },
+   "stickyTextPreview": "ASK ▾ Deals not set up yet Clients 7 Listings 14 Documents not set up yet Tours & tasks not set up yet Contacts 4 Website not set up yet Notes not set up yet",
+   "askExpanded": "true"
+  },
+  "foldedClicked": true,
+  "mFolded": {
+   "vw": 1440,
+   "vh": 900,
+   "aside": {
+    "x": 960,
+    "y": 0,
+    "w": 480,
+    "h": 900,
+    "top": 0,
+    "bottom": 900,
+    "left": 960,
+    "right": 1440
+   },
+   "scroller": {
+    "x": 961,
+    "y": 53,
+    "w": 479,
+    "h": 847,
+    "top": 53,
+    "bottom": 900,
+    "left": 961,
+    "right": 1440
+   },
+   "scrollerScrollTop": 0,
+   "scrollerScrollHeight": 847,
+   "scrollerClientHeight": 847,
+   "sticky": {
+    "x": 961,
+    "y": 69,
+    "w": 479,
+    "h": 60,
+    "top": 69,
+    "bottom": 129,
+    "left": 961,
+    "right": 1440
+   },
+   "stickyStyle": {
+    "position": "sticky",
+    "top": "0px",
+    "marginTop": "-16px",
+    "marginBottom": "4px",
+    "paddingTop": "16px",
+    "zIndex": "10",
+    "overflowY": "auto",
+    "maxHeight": "495px",
+    "display": "block"
+   },
+   "ask": {
+    "x": 977,
+    "y": 85,
+    "w": 447,
+    "h": 24,
+    "top": 85,
+    "bottom": 109,
+    "left": 977,
+    "right": 1424
+   },
+   "usage": {
+    "x": 977,
+    "y": 117,
+    "w": 447,
+    "h": 28,
+    "top": 117,
+    "bottom": 145,
+    "left": 977,
+    "right": 1424
+   },
+   "usageStyle": {
+    "position": "static",
+    "top": "auto",
+    "marginTop": "0px",
+    "marginBottom": "16px",
+    "paddingTop": "0px",
+    "zIndex": "auto",
+    "overflowY": "visible",
+    "maxHeight": "none",
+    "display": "block"
+   },
+   "overlapPx": 12,
+   "usageText": "$0.00 of $49.00 used this month 0%",
+   "spans": [
+    {
+     "text": "$0.00 of $49.00 used this month",
+     "rect": {
+      "x": 977,
+      "y": 117,
+      "w": 170.9,
+      "h": 18,
+      "top": 117,
+      "bottom": 135,
+      "left": 977,
+      "right": 1147.9
+     },
+     "coveredTop": 12,
+     "coveredByStickyAtMid": true,
+     "hitTag": "DIV"
+    },
+    {
+     "text": "$0.00",
+     "rect": {
+      "x": 977,
+      "y": 118,
+      "w": 29.5,
+      "h": 16,
+      "top": 118,
+      "bottom": 134,
+      "left": 977,
+      "right": 1006.5
+     },
+     "coveredTop": 11,
+     "coveredByStickyAtMid": true,
+     "hitTag": "DIV"
+    },
+    {
+     "text": "of $49.00 used this month",
+     "rect": {
+      "x": 1006.5,
+      "y": 118,
+      "w": 141.3,
+      "h": 16,
+      "top": 118,
+      "bottom": 134,
+      "left": 1006.5,
+      "right": 1147.9
+     },
+     "coveredTop": 11,
+     "coveredByStickyAtMid": true,
+     "hitTag": "DIV"
+    },
+    {
+     "text": "0%",
+     "rect": {
+      "x": 1407.7,
+      "y": 117,
+      "w": 16.3,
+      "h": 18,
+      "top": 117,
+      "bottom": 135,
+      "left": 1407.7,
+      "right": 1424
+     },
+     "coveredTop": 12,
+     "coveredByStickyAtMid": true,
+     "hitTag": "DIV"
+    }
+   ],
+   "hitAtUsageMid": {
+    "atX": 1007,
+    "atY": 131,
+    "tag": "SPAN",
+    "cls": "opacity-75",
+    "text": "of $49.00 used this month",
+    "inUsage": true,
+    "inSticky": false
+   },
+   "stickyTextPreview": "ASK ▸",
+   "askExpanded": "false"
+  },
+  "mScrolled": {
+   "vw": 1440,
+   "vh": 900,
+   "aside": {
+    "x": 960,
+    "y": 0,
+    "w": 480,
+    "h": 900,
+    "top": 0,
+    "bottom": 900,
+    "left": 960,
+    "right": 1440
+   },
+   "scroller": {
+    "x": 961,
+    "y": 53,
+    "w": 479,
+    "h": 847,
+    "top": 53,
+    "bottom": 900,
+    "left": 961,
+    "right": 1440
+   },
+   "scrollerScrollTop": 0,
+   "scrollerScrollHeight": 847,
+   "scrollerClientHeight": 847,
+   "sticky": {
+    "x": 961,
+    "y": 69,
+    "w": 479,
+    "h": 60,
+    "top": 69,
+    "bottom": 129,
+    "left": 961,
+    "right": 1440
+   },
+   "stickyStyle": {
+    "position": "sticky",
+    "top": "0px",
+    "marginTop": "-16px",
+    "marginBottom": "4px",
+    "paddingTop": "16px",
+    "zIndex": "10",
+    "overflowY": "auto",
+    "maxHeight": "495px",
+    "display": "block"
+   },
+   "ask": {
+    "x": 977,
+    "y": 85,
+    "w": 447,
+    "h": 24,
+    "top": 85,
+    "bottom": 109,
+    "left": 977,
+    "right": 1424
+   },
+   "usage": {
+    "x": 977,
+    "y": 117,
+    "w": 447,
+    "h": 28,
+    "top": 117,
+    "bottom": 145,
+    "left": 977,
+    "right": 1424
+   },
+   "usageStyle": {
+    "position": "static",
+    "top": "auto",
+    "marginTop": "0px",
+    "marginBottom": "16px",
+    "paddingTop": "0px",
+    "zIndex": "auto",
+    "overflowY": "visible",
+    "maxHeight": "none",
+    "display": "block"
+   },
+   "overlapPx": 12,
+   "usageText": "$0.00 of $49.00 used this month 0%",
+   "spans": [
+    {
+     "text": "$0.00 of $49.00 used this month",
+     "rect": {
+      "x": 977,
+      "y": 117,
+      "w": 170.9,
+      "h": 18,
+      "top": 117,
+      "bottom": 135,
+      "left": 977,
+      "right": 1147.9
+     },
+     "coveredTop": 12,
+     "coveredByStickyAtMid": true,
+     "hitTag": "DIV"
+    },
+    {
+     "text": "$0.00",
+     "rect": {
+      "x": 977,
+      "y": 118,
+      "w": 29.5,
+      "h": 16,
+      "top": 118,
+      "bottom": 134,
+      "left": 977,
+      "right": 1006.5
+     },
+     "coveredTop": 11,
+     "coveredByStickyAtMid": true,
+     "hitTag": "DIV"
+    },
+    {
+     "text": "of $49.00 used this month",
+     "rect": {
+      "x": 1006.5,
+      "y": 118,
+      "w": 141.3,
+      "h": 16,
+      "top": 118,
+      "bottom": 134,
+      "left": 1006.5,
+      "right": 1147.9
+     },
+     "coveredTop": 11,
+     "coveredByStickyAtMid": true,
+     "hitTag": "DIV"
+    },
+    {
+     "text": "0%",
+     "rect": {
+      "x": 1407.7,
+      "y": 117,
+      "w": 16.3,
+      "h": 18,
+      "top": 117,
+      "bottom": 135,
+      "left": 1407.7,
+      "right": 1424
+     },
+     "coveredTop": 12,
+     "coveredByStickyAtMid": true,
+     "hitTag": "DIV"
+    }
+   ],
+   "hitAtUsageMid": {
+    "atX": 1007,
+    "atY": 131,
+    "tag": "SPAN",
+    "cls": "opacity-75",
+    "text": "of $49.00 used this month",
+    "inUsage": true,
+    "inSticky": false
+   },
+   "stickyTextPreview": "ASK ▸",
+   "askExpanded": "false"
+  },
+  "clip": {
+   "x": 960,
+   "y": 327,
+   "width": 480,
+   "height": 150
+  }
+ },
+ "mobile": {
+  "beforeOpen": {
+   "error": "no panel aside"
+  },
+  "opened": true,
+  "m0": {
+   "vw": 375,
+   "vh": 812,
+   "aside": {
+    "x": 0,
+    "y": 0,
+    "w": 375,
+    "h": 812,
+    "top": 0,
+    "bottom": 812,
+    "left": 0,
+    "right": 375
+   },
+   "scroller": {
+    "x": 1,
+    "y": 53,
+    "w": 374,
+    "h": 759,
+    "top": 53,
+    "bottom": 812,
+    "left": 1,
+    "right": 375
+   },
+   "scrollerScrollTop": 0,
+   "scrollerScrollHeight": 822,
+   "scrollerClientHeight": 759,
+   "sticky": {
+    "x": 1,
+    "y": 69,
+    "w": 374,
+    "h": 328,
+    "top": 69,
+    "bottom": 397,
+    "left": 1,
+    "right": 375
+   },
+   "stickyStyle": {
+    "position": "sticky",
+    "top": "0px",
+    "marginTop": "-16px",
+    "marginBottom": "4px",
+    "paddingTop": "16px",
+    "zIndex": "10",
+    "overflowY": "auto",
+    "maxHeight": "446.6px",
+    "display": "block"
+   },
+   "ask": {
+    "x": 17,
+    "y": 85,
+    "w": 342,
+    "h": 292,
+    "top": 85,
+    "bottom": 377,
+    "left": 17,
+    "right": 359
+   },
+   "usage": {
+    "x": 17,
+    "y": 385,
+    "w": 342,
+    "h": 28,
+    "top": 385,
+    "bottom": 413,
+    "left": 17,
+    "right": 359
+   },
+   "usageStyle": {
+    "position": "static",
+    "top": "auto",
+    "marginTop": "0px",
+    "marginBottom": "16px",
+    "paddingTop": "0px",
+    "zIndex": "auto",
+    "overflowY": "visible",
+    "maxHeight": "none",
+    "display": "block"
+   },
+   "overlapPx": 12,
+   "usageText": "$0.00 of $49.00 used this month 0%",
+   "spans": [
+    {
+     "text": "$0.00 of $49.00 used this month",
+     "rect": {
+      "x": 17,
+      "y": 385,
+      "w": 170.9,
+      "h": 18,
+      "top": 385,
+      "bottom": 403,
+      "left": 17,
+      "right": 187.9
+     },
+     "coveredTop": 12,
+     "coveredByStickyAtMid": true,
+     "hitTag": "DIV"
+    },
+    {
+     "text": "$0.00",
+     "rect": {
+      "x": 17,
+      "y": 386,
+      "w": 29.5,
+      "h": 16,
+      "top": 386,
+      "bottom": 402,
+      "left": 17,
+      "right": 46.5
+     },
+     "coveredTop": 11,
+     "coveredByStickyAtMid": true,
+     "hitTag": "DIV"
+    },
+    {
+     "text": "of $49.00 used this month",
+     "rect": {
+      "x": 46.5,
+      "y": 386,
+      "w": 141.3,
+      "h": 16,
+      "top": 386,
+      "bottom": 402,
+      "left": 46.5,
+      "right": 187.9
+     },
+     "coveredTop": 11,
+     "coveredByStickyAtMid": true,
+     "hitTag": "DIV"
+    },
+    {
+     "text": "0%",
+     "rect": {
+      "x": 342.7,
+      "y": 385,
+      "w": 16.3,
+      "h": 18,
+      "top": 385,
+      "bottom": 403,
+      "left": 342.7,
+      "right": 359
+     },
+     "coveredTop": 12,
+     "coveredByStickyAtMid": true,
+     "hitTag": "DIV"
+    }
+   ],
+   "hitAtUsageMid": {
+    "atX": 47,
+    "atY": 399,
+    "tag": "SPAN",
+    "cls": "opacity-75",
+    "text": "of $49.00 used this month",
+    "inUsage": true,
+    "inSticky": false
+   },
+   "stickyTextPreview": "ASK ▾ Deals not set up yet Clients 7 Listings 14 Documents not set up yet Tours & tasks not set up yet Contacts 4 Website not set up yet Notes not set up yet",
+   "askExpanded": "true"
+  },
+  "foldedClicked": true,
+  "mFolded": {
+   "vw": 375,
+   "vh": 812,
+   "aside": {
+    "x": 0,
+    "y": 0,
+    "w": 375,
+    "h": 812,
+    "top": 0,
+    "bottom": 812,
+    "left": 0,
+    "right": 375
+   },
+   "scroller": {
+    "x": 1,
+    "y": 53,
+    "w": 374,
+    "h": 759,
+    "top": 53,
+    "bottom": 812,
+    "left": 1,
+    "right": 375
+   },
+   "scrollerScrollTop": 0,
+   "scrollerScrollHeight": 759,
+   "scrollerClientHeight": 759,
+   "sticky": {
+    "x": 1,
+    "y": 69,
+    "w": 374,
+    "h": 60,
+    "top": 69,
+    "bottom": 129,
+    "left": 1,
+    "right": 375
+   },
+   "stickyStyle": {
+    "position": "sticky",
+    "top": "0px",
+    "marginTop": "-16px",
+    "marginBottom": "4px",
+    "paddingTop": "16px",
+    "zIndex": "10",
+    "overflowY": "auto",
+    "maxHeight": "446.6px",
+    "display": "block"
+   },
+   "ask": {
+    "x": 17,
+    "y": 85,
+    "w": 342,
+    "h": 24,
+    "top": 85,
+    "bottom": 109,
+    "left": 17,
+    "right": 359
+   },
+   "usage": {
+    "x": 17,
+    "y": 117,
+    "w": 342,
+    "h": 28,
+    "top": 117,
+    "bottom": 145,
+    "left": 17,
+    "right": 359
+   },
+   "usageStyle": {
+    "position": "static",
+    "top": "auto",
+    "marginTop": "0px",
+    "marginBottom": "16px",
+    "paddingTop": "0px",
+    "zIndex": "auto",
+    "overflowY": "visible",
+    "maxHeight": "none",
+    "display": "block"
+   },
+   "overlapPx": 12,
+   "usageText": "$0.00 of $49.00 used this month 0%",
+   "spans": [
+    {
+     "text": "$0.00 of $49.00 used this month",
+     "rect": {
+      "x": 17,
+      "y": 117,
+      "w": 170.9,
+      "h": 18,
+      "top": 117,
+      "bottom": 135,
+      "left": 17,
+      "right": 187.9
+     },
+     "coveredTop": 12,
+     "coveredByStickyAtMid": true,
+     "hitTag": "DIV"
+    },
+    {
+     "text": "$0.00",
+     "rect": {
+      "x": 17,
+      "y": 118,
+      "w": 29.5,
+      "h": 16,
+      "top": 118,
+      "bottom": 134,
+      "left": 17,
+      "right": 46.5
+     },
+     "coveredTop": 11,
+     "coveredByStickyAtMid": true,
+     "hitTag": "DIV"
+    },
+    {
+     "text": "of $49.00 used this month",
+     "rect": {
+      "x": 46.5,
+      "y": 118,
+      "w": 141.3,
+      "h": 16,
+      "top": 118,
+      "bottom": 134,
+      "left": 46.5,
+      "right": 187.9
+     },
+     "coveredTop": 11,
+     "coveredByStickyAtMid": true,
+     "hitTag": "DIV"
+    },
+    {
+     "text": "0%",
+     "rect": {
+      "x": 342.7,
+      "y": 117,
+      "w": 16.3,
+      "h": 18,
+      "top": 117,
+      "bottom": 135,
+      "left": 342.7,
+      "right": 359
+     },
+     "coveredTop": 12,
+     "coveredByStickyAtMid": true,
+     "hitTag": "DIV"
+    }
+   ],
+   "hitAtUsageMid": {
+    "atX": 47,
+    "atY": 131,
+    "tag": "SPAN",
+    "cls": "opacity-75",
+    "text": "of $49.00 used this month",
+    "inUsage": true,
+    "inSticky": false
+   },
+   "stickyTextPreview": "ASK ▸",
+   "askExpanded": "false"
+  },
+  "clip": {
+   "x": 0,
+   "y": 327,
+   "width": 375,
+   "height": 150
+  }
+ }
+}

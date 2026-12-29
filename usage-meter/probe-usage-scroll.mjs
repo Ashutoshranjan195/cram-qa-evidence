@@ -1,0 +1,25 @@
+import { open, login, OUT, BASE } from "./login.mjs";
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const browser = await open({ width: 375, height: 812, mobile: true });
+const page = await browser.newPage();
+await login(page, "demo@example.com");
+await page.goto(`${BASE}/app`, { waitUntil: "domcontentloaded" });
+await sleep(3500);
+await page.evaluate(() => { const b = [...document.querySelectorAll("button")].find((x) => (x.textContent || "").trim() === "This chat"); b?.click(); });
+await sleep(1200);
+await page.waitForFunction(() => [...document.querySelectorAll("aside")].some((a) => a.querySelector('section[aria-label="Usage"]')), { timeout: 20000 }).catch(() => {});
+const m = await page.evaluate(() => {
+  const aside = [...document.querySelectorAll("aside")].find((a) => a.querySelector('section[aria-label="Usage"]'));
+  const scroller = [...aside.querySelectorAll("div")].find((d) => String(d.className).includes("overflow-y-auto") && String(d.className).includes("flex-1"));
+  const usage = aside.querySelector('section[aria-label="Usage"]');
+  const sticky = usage.previousElementSibling;
+  const R = (el) => { const r = el.getBoundingClientRect(); return { top: +r.top.toFixed(1), bottom: +r.bottom.toFixed(1) }; };
+  scroller.scrollTop = scroller.scrollHeight;
+  const u = R(usage), s = R(sticky);
+  const x = usage.getBoundingClientRect().left + 40, y = usage.getBoundingClientRect().top + 10;
+  const hit = document.elementFromPoint(x, y);
+  return { scrollTop: scroller.scrollTop, scrollMax: scroller.scrollHeight - scroller.clientHeight, sticky: s, usage: u, fullyCovered: s.bottom >= u.bottom, stickyContainsHit: sticky.contains(hit), hitTag: hit?.tagName };
+});
+console.log(JSON.stringify(m, null, 1));
+await page.screenshot({ path: `${OUT}/usage-mobile-scrolled-bottom.png` });
+await browser.close();
