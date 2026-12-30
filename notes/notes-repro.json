@@ -1,0 +1,3283 @@
+{
+  "pages": [
+    {
+      "path": "/app",
+      "consoleHits": [
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"deliverables\",\"chatReads\"],{\"type\":\"query\"}]'",
+          "location": {
+            "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+            "lineNumber": 308,
+            "columnNumber": 14
+          },
+          "stack": [
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 308,
+              "columnNumber": 14
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1042,
+              "columnNumber": 22
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 770,
+              "columnNumber": 48
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 812,
+              "columnNumber": 8
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1108,
+              "columnNumber": 39
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1419,
+              "columnNumber": 37
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1409,
+              "columnNumber": 29
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1399,
+              "columnNumber": 16
+            },
+            {
+              "url": "http://localhost:3000/src/shell/Shell.tsx",
+              "lineNumber": 113,
+              "columnNumber": 15
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 18566,
+              "columnNumber": 19
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 996,
+              "columnNumber": 71
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 9410,
+              "columnNumber": 162
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 9464,
+              "columnNumber": 59
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11039,
+              "columnNumber": 28
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11054,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11065,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 13149,
+              "columnNumber": 10
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 13087,
+              "columnNumber": 15
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 13513,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 13413,
+              "columnNumber": 121
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 13066,
+              "columnNumber": 10
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 12803,
+              "columnNumber": 10
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 12015,
+              "columnNumber": 8
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11949,
+              "columnNumber": 16
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 13504,
+              "columnNumber": 8
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 35,
+              "columnNumber": 49
+            }
+          ]
+        },
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"dashboard\",\"chatWorkspace\"],{\"type\":\"query\"}]'",
+          "location": {
+            "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+            "lineNumber": 308,
+            "columnNumber": 14
+          },
+          "stack": [
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 308,
+              "columnNumber": 14
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1042,
+              "columnNumber": 22
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 770,
+              "columnNumber": 48
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 812,
+              "columnNumber": 8
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1108,
+              "columnNumber": 39
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1419,
+              "columnNumber": 37
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1409,
+              "columnNumber": 29
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1399,
+              "columnNumber": 16
+            },
+            {
+              "url": "http://localhost:3000/src/shell/Shell.tsx",
+              "lineNumber": 165,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 18566,
+              "columnNumber": 19
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 996,
+              "columnNumber": 71
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 9410,
+              "columnNumber": 162
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 9464,
+              "columnNumber": 59
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11039,
+              "columnNumber": 28
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11054,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11065,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 13149,
+              "columnNumber": 10
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 13087,
+              "columnNumber": 15
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 13513,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 13413,
+              "columnNumber": 121
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 13066,
+              "columnNumber": 10
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 12803,
+              "columnNumber": 10
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 12015,
+              "columnNumber": 8
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11949,
+              "columnNumber": 16
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 13504,
+              "columnNumber": 8
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 35,
+              "columnNumber": 49
+            }
+          ]
+        },
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"deliverables\",\"chatReads\"],{\"type\":\"query\"}]'",
+          "location": {
+            "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+            "lineNumber": 308,
+            "columnNumber": 14
+          },
+          "stack": [
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 308,
+              "columnNumber": 14
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1042,
+              "columnNumber": 22
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 770,
+              "columnNumber": 48
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 794,
+              "columnNumber": 10
+            }
+          ]
+        },
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"dashboard\",\"chatWorkspace\"],{\"type\":\"query\"}]'",
+          "location": {
+            "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+            "lineNumber": 308,
+            "columnNumber": 14
+          },
+          "stack": [
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 308,
+              "columnNumber": 14
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1042,
+              "columnNumber": 22
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 770,
+              "columnNumber": 48
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 794,
+              "columnNumber": 10
+            }
+          ]
+        },
+        {
+          "type": "error",
+          "text": "[API Query Error] Error: Missing queryFn: '[[\"deliverables\",\"chatReads\"],{\"type\":\"query\"}]'",
+          "location": {
+            "url": "http://localhost:3000/src/main.tsx?v=ryO54M6TVvvR6AsXwOQ_k",
+            "lineNumber": 25,
+            "columnNumber": 12
+          },
+          "stack": [
+            {
+              "url": "http://localhost:3000/src/main.tsx?v=ryO54M6TVvvR6AsXwOQ_k",
+              "lineNumber": 25,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 2644,
+              "columnNumber": 8
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 2643,
+              "columnNumber": 21
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 605,
+              "columnNumber": 17
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 2642,
+              "columnNumber": 18
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1225,
+              "columnNumber": 18
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 605,
+              "columnNumber": 17
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1221,
+              "columnNumber": 18
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1136,
+              "columnNumber": 20
+            }
+          ]
+        },
+        {
+          "type": "error",
+          "text": "[API Query Error] Error: Missing queryFn: '[[\"dashboard\",\"chatWorkspace\"],{\"type\":\"query\"}]'",
+          "location": {
+            "url": "http://localhost:3000/src/main.tsx?v=ryO54M6TVvvR6AsXwOQ_k",
+            "lineNumber": 25,
+            "columnNumber": 12
+          },
+          "stack": [
+            {
+              "url": "http://localhost:3000/src/main.tsx?v=ryO54M6TVvvR6AsXwOQ_k",
+              "lineNumber": 25,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 2644,
+              "columnNumber": 8
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 2643,
+              "columnNumber": 21
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 605,
+              "columnNumber": 17
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 2642,
+              "columnNumber": 18
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1225,
+              "columnNumber": 18
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 605,
+              "columnNumber": 17
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1221,
+              "columnNumber": 18
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1136,
+              "columnNumber": 20
+            }
+          ]
+        }
+      ],
+      "pageErrorsOrConsoleSample": [
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"deliverables\",\"chatReads\"],{\"type\":\"query\"}]'"
+        },
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"dashboard\",\"chatWorkspace\"],{\"type\":\"query\"}]'"
+        },
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"deliverables\",\"chatReads\"],{\"type\":\"query\"}]'"
+        },
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"dashboard\",\"chatWorkspace\"],{\"type\":\"query\"}]'"
+        },
+        {
+          "type": "error",
+          "text": "[API Query Error] Error: Missing queryFn: '[[\"deliverables\",\"chatReads\"],{\"type\":\"query\"}]'"
+        },
+        {
+          "type": "error",
+          "text": "[API Query Error] Error: Missing queryFn: '[[\"dashboard\",\"chatWorkspace\"],{\"type\":\"query\"}]'"
+        }
+      ],
+      "trpcCalls": [
+        {
+          "url": "http://localhost:3000/api/trpc/dashboard.getFeed,dashboard.queuedMessages,deliverables.chatReads,dashboard.chatWorkspace?batch=1&input=%7B%220%22%3A%7B%22json%22%3A%7B%22limit%22%3A120%2C%22threadId%22%3A1%7D%7D%2C%221%2",
+          "status": 200
+        }
+      ],
+      "openerInPage": false
+    },
+    {
+      "path": "/app/today",
+      "consoleHits": [
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"deliverables\",\"chatReads\"],{\"type\":\"query\"}]'",
+          "location": {
+            "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+            "lineNumber": 308,
+            "columnNumber": 14
+          },
+          "stack": [
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 308,
+              "columnNumber": 14
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1042,
+              "columnNumber": 22
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 770,
+              "columnNumber": 48
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 812,
+              "columnNumber": 8
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1108,
+              "columnNumber": 39
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1419,
+              "columnNumber": 37
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1409,
+              "columnNumber": 29
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1399,
+              "columnNumber": 16
+            },
+            {
+              "url": "http://localhost:3000/src/shell/Shell.tsx",
+              "lineNumber": 113,
+              "columnNumber": 15
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 18566,
+              "columnNumber": 19
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 996,
+              "columnNumber": 71
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 9410,
+              "columnNumber": 162
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 9464,
+              "columnNumber": 59
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11039,
+              "columnNumber": 28
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11054,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11065,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 13149,
+              "columnNumber": 10
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 13087,
+              "columnNumber": 15
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 13513,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 13413,
+              "columnNumber": 121
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 13066,
+              "columnNumber": 10
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 12803,
+              "columnNumber": 10
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 12015,
+              "columnNumber": 8
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11949,
+              "columnNumber": 16
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 13504,
+              "columnNumber": 8
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 35,
+              "columnNumber": 49
+            }
+          ]
+        },
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"dashboard\",\"chatWorkspace\"],{\"type\":\"query\"}]'",
+          "location": {
+            "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+            "lineNumber": 308,
+            "columnNumber": 14
+          },
+          "stack": [
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 308,
+              "columnNumber": 14
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1042,
+              "columnNumber": 22
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 770,
+              "columnNumber": 48
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 812,
+              "columnNumber": 8
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1108,
+              "columnNumber": 39
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1419,
+              "columnNumber": 37
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1409,
+              "columnNumber": 29
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1399,
+              "columnNumber": 16
+            },
+            {
+              "url": "http://localhost:3000/src/shell/Shell.tsx",
+              "lineNumber": 165,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 18566,
+              "columnNumber": 19
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 996,
+              "columnNumber": 71
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 9410,
+              "columnNumber": 162
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 9464,
+              "columnNumber": 59
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11039,
+              "columnNumber": 28
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11054,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11065,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 13149,
+              "columnNumber": 10
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 13087,
+              "columnNumber": 15
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 13513,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 13413,
+              "columnNumber": 121
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 13066,
+              "columnNumber": 10
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 12803,
+              "columnNumber": 10
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 12015,
+              "columnNumber": 8
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11949,
+              "columnNumber": 16
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 13504,
+              "columnNumber": 8
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 35,
+              "columnNumber": 49
+            }
+          ]
+        },
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"deliverables\",\"chatReads\"],{\"type\":\"query\"}]'",
+          "location": {
+            "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+            "lineNumber": 308,
+            "columnNumber": 14
+          },
+          "stack": [
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 308,
+              "columnNumber": 14
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1042,
+              "columnNumber": 22
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 770,
+              "columnNumber": 48
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 794,
+              "columnNumber": 10
+            }
+          ]
+        },
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"dashboard\",\"chatWorkspace\"],{\"type\":\"query\"}]'",
+          "location": {
+            "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+            "lineNumber": 308,
+            "columnNumber": 14
+          },
+          "stack": [
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 308,
+              "columnNumber": 14
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1042,
+              "columnNumber": 22
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 770,
+              "columnNumber": 48
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 794,
+              "columnNumber": 10
+            }
+          ]
+        },
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"deliverables\",\"chatReads\"],{\"type\":\"query\"}]'",
+          "location": {
+            "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+            "lineNumber": 308,
+            "columnNumber": 14
+          },
+          "stack": [
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 308,
+              "columnNumber": 14
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1042,
+              "columnNumber": 22
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 770,
+              "columnNumber": 48
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 794,
+              "columnNumber": 10
+            }
+          ]
+        },
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"dashboard\",\"chatWorkspace\"],{\"type\":\"query\"}]'",
+          "location": {
+            "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+            "lineNumber": 308,
+            "columnNumber": 14
+          },
+          "stack": [
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 308,
+              "columnNumber": 14
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1042,
+              "columnNumber": 22
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 770,
+              "columnNumber": 48
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 794,
+              "columnNumber": 10
+            }
+          ]
+        },
+        {
+          "type": "error",
+          "text": "[API Query Error] Error: Missing queryFn: '[[\"deliverables\",\"chatReads\"],{\"type\":\"query\"}]'",
+          "location": {
+            "url": "http://localhost:3000/src/main.tsx?v=u0oBospmj0h_tKboWcoY8",
+            "lineNumber": 25,
+            "columnNumber": 12
+          },
+          "stack": [
+            {
+              "url": "http://localhost:3000/src/main.tsx?v=u0oBospmj0h_tKboWcoY8",
+              "lineNumber": 25,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 2644,
+              "columnNumber": 8
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 2643,
+              "columnNumber": 21
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 605,
+              "columnNumber": 17
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 2642,
+              "columnNumber": 18
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1225,
+              "columnNumber": 18
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 605,
+              "columnNumber": 17
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1221,
+              "columnNumber": 18
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1136,
+              "columnNumber": 20
+            }
+          ]
+        },
+        {
+          "type": "error",
+          "text": "[API Query Error] Error: Missing queryFn: '[[\"dashboard\",\"chatWorkspace\"],{\"type\":\"query\"}]'",
+          "location": {
+            "url": "http://localhost:3000/src/main.tsx?v=u0oBospmj0h_tKboWcoY8",
+            "lineNumber": 25,
+            "columnNumber": 12
+          },
+          "stack": [
+            {
+              "url": "http://localhost:3000/src/main.tsx?v=u0oBospmj0h_tKboWcoY8",
+              "lineNumber": 25,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 2644,
+              "columnNumber": 8
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 2643,
+              "columnNumber": 21
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 605,
+              "columnNumber": 17
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 2642,
+              "columnNumber": 18
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1225,
+              "columnNumber": 18
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 605,
+              "columnNumber": 17
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1221,
+              "columnNumber": 18
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1136,
+              "columnNumber": 20
+            }
+          ]
+        }
+      ],
+      "pageErrorsOrConsoleSample": [
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"deliverables\",\"chatReads\"],{\"type\":\"query\"}]'"
+        },
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"dashboard\",\"chatWorkspace\"],{\"type\":\"query\"}]'"
+        },
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"deliverables\",\"chatReads\"],{\"type\":\"query\"}]'"
+        },
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"dashboard\",\"chatWorkspace\"],{\"type\":\"query\"}]'"
+        },
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"deliverables\",\"chatReads\"],{\"type\":\"query\"}]'"
+        },
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"dashboard\",\"chatWorkspace\"],{\"type\":\"query\"}]'"
+        },
+        {
+          "type": "error",
+          "text": "[API Query Error] Error: Missing queryFn: '[[\"deliverables\",\"chatReads\"],{\"type\":\"query\"}]'"
+        },
+        {
+          "type": "error",
+          "text": "[API Query Error] Error: Missing queryFn: '[[\"dashboard\",\"chatWorkspace\"],{\"type\":\"query\"}]'"
+        }
+      ],
+      "trpcCalls": [
+        {
+          "url": "http://localhost:3000/api/trpc/deliverables.chatReads,dashboard.chatWorkspace?batch=1&input=%7B%220%22%3A%7B%22json%22%3A%7B%22thread%22%3A1%7D%7D%2C%221%22%3A%7B%22json%22%3A%7B%22thread%22%3A1%7D%7D%7D",
+          "status": 200
+        }
+      ],
+      "openerInPage": true
+    },
+    {
+      "path": "/app/customers",
+      "consoleHits": [
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"deliverables\",\"chatReads\"],{\"type\":\"query\"}]'",
+          "location": {
+            "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+            "lineNumber": 308,
+            "columnNumber": 14
+          },
+          "stack": [
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 308,
+              "columnNumber": 14
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1042,
+              "columnNumber": 22
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 770,
+              "columnNumber": 48
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 812,
+              "columnNumber": 8
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1108,
+              "columnNumber": 39
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1419,
+              "columnNumber": 37
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1409,
+              "columnNumber": 29
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1399,
+              "columnNumber": 16
+            },
+            {
+              "url": "http://localhost:3000/src/shell/Shell.tsx",
+              "lineNumber": 113,
+              "columnNumber": 15
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 18566,
+              "columnNumber": 19
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 996,
+              "columnNumber": 71
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 9410,
+              "columnNumber": 162
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 9464,
+              "columnNumber": 59
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11039,
+              "columnNumber": 28
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11054,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11065,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 13149,
+              "columnNumber": 10
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 12775,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 35,
+              "columnNumber": 49
+            }
+          ]
+        },
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"dashboard\",\"chatWorkspace\"],{\"type\":\"query\"}]'",
+          "location": {
+            "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+            "lineNumber": 308,
+            "columnNumber": 14
+          },
+          "stack": [
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 308,
+              "columnNumber": 14
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1042,
+              "columnNumber": 22
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 770,
+              "columnNumber": 48
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 812,
+              "columnNumber": 8
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1108,
+              "columnNumber": 39
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1419,
+              "columnNumber": 37
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1409,
+              "columnNumber": 29
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1399,
+              "columnNumber": 16
+            },
+            {
+              "url": "http://localhost:3000/src/shell/Shell.tsx",
+              "lineNumber": 165,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 18566,
+              "columnNumber": 19
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 996,
+              "columnNumber": 71
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 9410,
+              "columnNumber": 162
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 9464,
+              "columnNumber": 59
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11039,
+              "columnNumber": 28
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11054,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11065,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 13149,
+              "columnNumber": 10
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 12775,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 35,
+              "columnNumber": 49
+            }
+          ]
+        },
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"deliverables\",\"chatReads\"],{\"type\":\"query\"}]'",
+          "location": {
+            "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+            "lineNumber": 308,
+            "columnNumber": 14
+          },
+          "stack": [
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 308,
+              "columnNumber": 14
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1042,
+              "columnNumber": 22
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 770,
+              "columnNumber": 48
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 794,
+              "columnNumber": 10
+            }
+          ]
+        },
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"dashboard\",\"chatWorkspace\"],{\"type\":\"query\"}]'",
+          "location": {
+            "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+            "lineNumber": 308,
+            "columnNumber": 14
+          },
+          "stack": [
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 308,
+              "columnNumber": 14
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1042,
+              "columnNumber": 22
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 770,
+              "columnNumber": 48
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 794,
+              "columnNumber": 10
+            }
+          ]
+        },
+        {
+          "type": "error",
+          "text": "[API Query Error] Error: Missing queryFn: '[[\"deliverables\",\"chatReads\"],{\"type\":\"query\"}]'",
+          "location": {
+            "url": "http://localhost:3000/src/main.tsx?v=tDPiWsoioNKP0iwQQMfF8",
+            "lineNumber": 25,
+            "columnNumber": 12
+          },
+          "stack": [
+            {
+              "url": "http://localhost:3000/src/main.tsx?v=tDPiWsoioNKP0iwQQMfF8",
+              "lineNumber": 25,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 2644,
+              "columnNumber": 8
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 2643,
+              "columnNumber": 21
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 605,
+              "columnNumber": 17
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 2642,
+              "columnNumber": 18
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1225,
+              "columnNumber": 18
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 605,
+              "columnNumber": 17
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1221,
+              "columnNumber": 18
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1136,
+              "columnNumber": 20
+            }
+          ]
+        },
+        {
+          "type": "error",
+          "text": "[API Query Error] Error: Missing queryFn: '[[\"dashboard\",\"chatWorkspace\"],{\"type\":\"query\"}]'",
+          "location": {
+            "url": "http://localhost:3000/src/main.tsx?v=tDPiWsoioNKP0iwQQMfF8",
+            "lineNumber": 25,
+            "columnNumber": 12
+          },
+          "stack": [
+            {
+              "url": "http://localhost:3000/src/main.tsx?v=tDPiWsoioNKP0iwQQMfF8",
+              "lineNumber": 25,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 2644,
+              "columnNumber": 8
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 2643,
+              "columnNumber": 21
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 605,
+              "columnNumber": 17
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 2642,
+              "columnNumber": 18
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1225,
+              "columnNumber": 18
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 605,
+              "columnNumber": 17
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1221,
+              "columnNumber": 18
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1136,
+              "columnNumber": 20
+            }
+          ]
+        }
+      ],
+      "pageErrorsOrConsoleSample": [
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"deliverables\",\"chatReads\"],{\"type\":\"query\"}]'"
+        },
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"dashboard\",\"chatWorkspace\"],{\"type\":\"query\"}]'"
+        },
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"deliverables\",\"chatReads\"],{\"type\":\"query\"}]'"
+        },
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"dashboard\",\"chatWorkspace\"],{\"type\":\"query\"}]'"
+        },
+        {
+          "type": "error",
+          "text": "[API Query Error] Error: Missing queryFn: '[[\"deliverables\",\"chatReads\"],{\"type\":\"query\"}]'"
+        },
+        {
+          "type": "error",
+          "text": "[API Query Error] Error: Missing queryFn: '[[\"dashboard\",\"chatWorkspace\"],{\"type\":\"query\"}]'"
+        }
+      ],
+      "trpcCalls": [
+        {
+          "url": "http://localhost:3000/api/trpc/deliverables.chatReads,dashboard.chatWorkspace?batch=1&input=%7B%220%22%3A%7B%22json%22%3A%7B%22thread%22%3A1%7D%7D%2C%221%22%3A%7B%22json%22%3A%7B%22thread%22%3A1%7D%7D%7D",
+          "status": 200
+        }
+      ],
+      "openerInPage": false
+    },
+    {
+      "path": "/app/library",
+      "consoleHits": [
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"deliverables\",\"chatReads\"],{\"type\":\"query\"}]'",
+          "location": {
+            "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+            "lineNumber": 308,
+            "columnNumber": 14
+          },
+          "stack": [
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 308,
+              "columnNumber": 14
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1042,
+              "columnNumber": 22
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 770,
+              "columnNumber": 48
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 812,
+              "columnNumber": 8
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1108,
+              "columnNumber": 39
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1419,
+              "columnNumber": 37
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1409,
+              "columnNumber": 29
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1399,
+              "columnNumber": 16
+            },
+            {
+              "url": "http://localhost:3000/src/shell/Shell.tsx",
+              "lineNumber": 113,
+              "columnNumber": 15
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 18566,
+              "columnNumber": 19
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 996,
+              "columnNumber": 71
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 9410,
+              "columnNumber": 162
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 9464,
+              "columnNumber": 59
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11039,
+              "columnNumber": 28
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11054,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11065,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 13149,
+              "columnNumber": 10
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 12775,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 35,
+              "columnNumber": 49
+            }
+          ]
+        },
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"dashboard\",\"chatWorkspace\"],{\"type\":\"query\"}]'",
+          "location": {
+            "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+            "lineNumber": 308,
+            "columnNumber": 14
+          },
+          "stack": [
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 308,
+              "columnNumber": 14
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1042,
+              "columnNumber": 22
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 770,
+              "columnNumber": 48
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 812,
+              "columnNumber": 8
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1108,
+              "columnNumber": 39
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1419,
+              "columnNumber": 37
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1409,
+              "columnNumber": 29
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1399,
+              "columnNumber": 16
+            },
+            {
+              "url": "http://localhost:3000/src/shell/Shell.tsx",
+              "lineNumber": 165,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 18566,
+              "columnNumber": 19
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 996,
+              "columnNumber": 71
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 9410,
+              "columnNumber": 162
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 9464,
+              "columnNumber": 59
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11039,
+              "columnNumber": 28
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11054,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11200,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11032,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11009,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 11065,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 13149,
+              "columnNumber": 10
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 12775,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/react-dom_client.js?v=9200509b",
+              "lineNumber": 35,
+              "columnNumber": 49
+            }
+          ]
+        },
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"deliverables\",\"chatReads\"],{\"type\":\"query\"}]'",
+          "location": {
+            "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+            "lineNumber": 308,
+            "columnNumber": 14
+          },
+          "stack": [
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 308,
+              "columnNumber": 14
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1042,
+              "columnNumber": 22
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 770,
+              "columnNumber": 48
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 794,
+              "columnNumber": 10
+            }
+          ]
+        },
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"dashboard\",\"chatWorkspace\"],{\"type\":\"query\"}]'",
+          "location": {
+            "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+            "lineNumber": 308,
+            "columnNumber": 14
+          },
+          "stack": [
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 308,
+              "columnNumber": 14
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1042,
+              "columnNumber": 22
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 770,
+              "columnNumber": 48
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 794,
+              "columnNumber": 10
+            }
+          ]
+        },
+        {
+          "type": "error",
+          "text": "[API Query Error] Error: Missing queryFn: '[[\"deliverables\",\"chatReads\"],{\"type\":\"query\"}]'",
+          "location": {
+            "url": "http://localhost:3000/src/main.tsx?v=kUKwOmdzofCfxTTmmj10d",
+            "lineNumber": 25,
+            "columnNumber": 12
+          },
+          "stack": [
+            {
+              "url": "http://localhost:3000/src/main.tsx?v=kUKwOmdzofCfxTTmmj10d",
+              "lineNumber": 25,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 2644,
+              "columnNumber": 8
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 2643,
+              "columnNumber": 21
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 605,
+              "columnNumber": 17
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 2642,
+              "columnNumber": 18
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1225,
+              "columnNumber": 18
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 605,
+              "columnNumber": 17
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1221,
+              "columnNumber": 18
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1136,
+              "columnNumber": 20
+            }
+          ]
+        },
+        {
+          "type": "error",
+          "text": "[API Query Error] Error: Missing queryFn: '[[\"dashboard\",\"chatWorkspace\"],{\"type\":\"query\"}]'",
+          "location": {
+            "url": "http://localhost:3000/src/main.tsx?v=kUKwOmdzofCfxTTmmj10d",
+            "lineNumber": 25,
+            "columnNumber": 12
+          },
+          "stack": [
+            {
+              "url": "http://localhost:3000/src/main.tsx?v=kUKwOmdzofCfxTTmmj10d",
+              "lineNumber": 25,
+              "columnNumber": 12
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 2644,
+              "columnNumber": 8
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 2643,
+              "columnNumber": 21
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 605,
+              "columnNumber": 17
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 2642,
+              "columnNumber": 18
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1225,
+              "columnNumber": 18
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 605,
+              "columnNumber": 17
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1221,
+              "columnNumber": 18
+            },
+            {
+              "url": "http://localhost:3000/@fs/C:/Users/AFTAB/Documents/Default%20Project/cram/node_modules/.vite/deps/chunk-CSSIXMTF.js?v=9200509b",
+              "lineNumber": 1136,
+              "columnNumber": 20
+            }
+          ]
+        }
+      ],
+      "pageErrorsOrConsoleSample": [
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"deliverables\",\"chatReads\"],{\"type\":\"query\"}]'"
+        },
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"dashboard\",\"chatWorkspace\"],{\"type\":\"query\"}]'"
+        },
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"deliverables\",\"chatReads\"],{\"type\":\"query\"}]'"
+        },
+        {
+          "type": "error",
+          "text": "Attempted to invoke queryFn when set to skipToken. This is likely a configuration error. Query hash: '[[\"dashboard\",\"chatWorkspace\"],{\"type\":\"query\"}]'"
+        },
+        {
+          "type": "error",
+          "text": "[API Query Error] Error: Missing queryFn: '[[\"deliverables\",\"chatReads\"],{\"type\":\"query\"}]'"
+        },
+        {
+          "type": "error",
+          "text": "[API Query Error] Error: Missing queryFn: '[[\"dashboard\",\"chatWorkspace\"],{\"type\":\"query\"}]'"
+        }
+      ],
+      "trpcCalls": [
+        {
+          "url": "http://localhost:3000/api/trpc/deliverables.chatReads,dashboard.chatWorkspace?batch=1&input=%7B%220%22%3A%7B%22json%22%3A%7B%22thread%22%3A1%7D%7D%2C%221%22%3A%7B%22json%22%3A%7B%22thread%22%3A1%7D%7D%7D",
+          "status": 200
+        }
+      ],
+      "openerInPage": false
+    }
+  ],
+  "today": {
+    "url": "http://localhost:3000/app/today",
+    "title": "Cram: the CRM you talk to",
+    "hasOpenerText": true,
+    "topText": "Cram\nNew chat\nChat\nToday\nLibrary\nKnowledge\nCustomers\nDeals\nClients\nProperties\nProperty Management\nSet up\nSettings\nSupport\nRECENT\nShow my contacts\nShow my contacts\nToday\n\nWednesday, December 30\n\nOpener not written: the model returned no text.\n\nAnything happen yesterday? Tell me in the chat and it goes in your knowledge.\n\nNEXT\nWhere do enquiries drop off?\nNot used in the last 60 days\nGETTING STARTED · 1 OF 4\nHide\n1. Bring in what you already have\n2",
+    "openerText": "Opener not written: the model returned no text.",
+    "openerRect": {
+      "x": 272,
+      "y": 105.5,
+      "w": 656,
+      "h": 22.8
+    }
+  }
+}

@@ -1,0 +1,343 @@
+{
+ "label": "after",
+ "desktop": {
+  "url": "http://localhost:3000/app",
+  "m0": {
+   "viewport": {
+    "w": 1440,
+    "h": 900
+   },
+   "scroller": {
+    "x": 961,
+    "y": 53,
+    "w": 479,
+    "h": 847,
+    "top": 53,
+    "bottom": 900
+   },
+   "scrollerScrollTop": 0,
+   "scrollerScrollMax": 0,
+   "sticky": {
+    "x": 961,
+    "y": 53,
+    "w": 479,
+    "h": 328,
+    "top": 53,
+    "bottom": 381
+   },
+   "stickyComputed": {
+    "position": "sticky",
+    "top": "-16px",
+    "marginTop": "-16px",
+    "paddingTop": "16px"
+   },
+   "usage": {
+    "x": 977,
+    "y": 385,
+    "w": 447,
+    "h": 28,
+    "top": 385,
+    "bottom": 413
+   },
+   "textLine": {
+    "x": 977,
+    "y": 385,
+    "w": 170.9,
+    "h": 18,
+    "top": 385,
+    "bottom": 403
+   },
+   "percent": {
+    "x": 1407.7,
+    "y": 385,
+    "w": 16.3,
+    "h": 18,
+    "top": 385,
+    "bottom": 403
+   },
+   "gapAboveSticky": 0,
+   "gapStickyToUsage": 4,
+   "overlapPx": -4,
+   "textCoveredPx": 0,
+   "hitAtTextMid": {
+    "at": [
+     1007,
+     394
+    ],
+    "tag": "SPAN",
+    "inUsage": true,
+    "inSticky": false,
+    "text": "of $49.00 used this month"
+   },
+   "hitAtPercentMid": {
+    "at": [
+     1415.9,
+     394
+    ],
+    "tag": "SPAN",
+    "inUsage": true,
+    "inSticky": false,
+    "text": "0%"
+   },
+   "folded": false
+  },
+  "foldedClicked": true,
+  "mFolded": {
+   "viewport": {
+    "w": 1440,
+    "h": 900
+   },
+   "scroller": {
+    "x": 961,
+    "y": 53,
+    "w": 479,
+    "h": 847,
+    "top": 53,
+    "bottom": 900
+   },
+   "scrollerScrollTop": 0,
+   "scrollerScrollMax": 0,
+   "sticky": {
+    "x": 961,
+    "y": 53,
+    "w": 479,
+    "h": 60,
+    "top": 53,
+    "bottom": 113
+   },
+   "stickyComputed": {
+    "position": "sticky",
+    "top": "-16px",
+    "marginTop": "-16px",
+    "paddingTop": "16px"
+   },
+   "usage": {
+    "x": 977,
+    "y": 117,
+    "w": 447,
+    "h": 28,
+    "top": 117,
+    "bottom": 145
+   },
+   "textLine": {
+    "x": 977,
+    "y": 117,
+    "w": 170.9,
+    "h": 18,
+    "top": 117,
+    "bottom": 135
+   },
+   "percent": {
+    "x": 1407.7,
+    "y": 117,
+    "w": 16.3,
+    "h": 18,
+    "top": 117,
+    "bottom": 135
+   },
+   "gapAboveSticky": 0,
+   "gapStickyToUsage": 4,
+   "overlapPx": -4,
+   "textCoveredPx": 0,
+   "hitAtTextMid": {
+    "at": [
+     1007,
+     126
+    ],
+    "tag": "SPAN",
+    "inUsage": true,
+    "inSticky": false,
+    "text": "of $49.00 used this month"
+   },
+   "hitAtPercentMid": {
+    "at": [
+     1415.9,
+     126
+    ],
+    "tag": "SPAN",
+    "inUsage": true,
+    "inSticky": false,
+    "text": "0%"
+   },
+   "folded": true
+  },
+  "clip": {
+   "x": 961,
+   "y": 311,
+   "width": 479,
+   "height": 150
+  }
+ },
+ "mobile": {
+  "url": "http://localhost:3000/app",
+  "opened": true,
+  "m0": {
+   "viewport": {
+    "w": 375,
+    "h": 812
+   },
+   "scroller": {
+    "x": 1,
+    "y": 53,
+    "w": 374,
+    "h": 759,
+    "top": 53,
+    "bottom": 812
+   },
+   "scrollerScrollTop": 0,
+   "scrollerScrollMax": 63,
+   "sticky": {
+    "x": 1,
+    "y": 53,
+    "w": 374,
+    "h": 328,
+    "top": 53,
+    "bottom": 381
+   },
+   "stickyComputed": {
+    "position": "sticky",
+    "top": "-16px",
+    "marginTop": "-16px",
+    "paddingTop": "16px"
+   },
+   "usage": {
+    "x": 17,
+    "y": 385,
+    "w": 342,
+    "h": 28,
+    "top": 385,
+    "bottom": 413
+   },
+   "textLine": {
+    "x": 17,
+    "y": 385,
+    "w": 170.9,
+    "h": 18,
+    "top": 385,
+    "bottom": 403
+   },
+   "percent": {
+    "x": 342.7,
+    "y": 385,
+    "w": 16.3,
+    "h": 18,
+    "top": 385,
+    "bottom": 403
+   },
+   "gapAboveSticky": 0,
+   "gapStickyToUsage": 4,
+   "overlapPx": -4,
+   "textCoveredPx": 0,
+   "hitAtTextMid": {
+    "at": [
+     47,
+     394
+    ],
+    "tag": "SPAN",
+    "inUsage": true,
+    "inSticky": false,
+    "text": "of $49.00 used this month"
+   },
+   "hitAtPercentMid": {
+    "at": [
+     350.9,
+     394
+    ],
+    "tag": "SPAN",
+    "inUsage": true,
+    "inSticky": false,
+    "text": "0%"
+   },
+   "folded": false
+  },
+  "scrollInfo": {
+   "max": 63,
+   "top": 63
+  },
+  "mBottom": {
+   "viewport": {
+    "w": 375,
+    "h": 812
+   },
+   "scroller": {
+    "x": 1,
+    "y": 53,
+    "w": 374,
+    "h": 759,
+    "top": 53,
+    "bottom": 812
+   },
+   "scrollerScrollTop": 63,
+   "scrollerScrollMax": 63,
+   "sticky": {
+    "x": 1,
+    "y": 53,
+    "w": 374,
+    "h": 328,
+    "top": 53,
+    "bottom": 381
+   },
+   "stickyComputed": {
+    "position": "sticky",
+    "top": "-16px",
+    "marginTop": "-16px",
+    "paddingTop": "16px"
+   },
+   "usage": {
+    "x": 17,
+    "y": 322,
+    "w": 342,
+    "h": 28,
+    "top": 322,
+    "bottom": 350
+   },
+   "textLine": {
+    "x": 17,
+    "y": 322,
+    "w": 170.9,
+    "h": 18,
+    "top": 322,
+    "bottom": 340
+   },
+   "percent": {
+    "x": 342.7,
+    "y": 322,
+    "w": 16.3,
+    "h": 18,
+    "top": 322,
+    "bottom": 340
+   },
+   "gapAboveSticky": 0,
+   "gapStickyToUsage": -59,
+   "overlapPx": 59,
+   "textCoveredPx": 59,
+   "hitAtTextMid": {
+    "at": [
+     47,
+     331
+    ],
+    "tag": "DIV",
+    "inUsage": false,
+    "inSticky": true,
+    "text": "Notesnot set up yet"
+   },
+   "hitAtPercentMid": {
+    "at": [
+     350.9,
+     331
+    ],
+    "tag": "DIV",
+    "inUsage": false,
+    "inSticky": true,
+    "text": "Notesnot set up yet"
+   },
+   "folded": false
+  },
+  "clip": {
+   "x": 0,
+   "y": 311,
+   "width": 375,
+   "height": 150
+  }
+ }
+}
